@@ -498,9 +498,126 @@
     .topic-list li.checked-item {
       color: var(--text-muted);
     }
+    .belt-hook {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      border-radius: 6px;
+      padding: 7px 12px;
+      margin-bottom: 12px;
+    }
+    .toolbar-btn.active {
+      background-color: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    body.recall-mode .topic-list > li {
+      cursor: pointer;
+    }
+    body.recall-mode .topic-list > li:not(.revealed) .recall-hide {
+      filter: blur(5px);
+      user-select: none;
+      transition: filter 0.15s ease;
+    }
+    body.recall-mode .topic-list > li.revealed .recall-hide {
+      filter: none;
+    }
+    body.recall-mode .form-summary-box {
+      cursor: pointer;
+    }
+    body.recall-mode .form-summary-box:not(.revealed) .form-recall-body {
+      filter: blur(5px);
+      user-select: none;
+      transition: filter 0.15s ease;
+    }
+    body.recall-mode .form-summary-box.revealed .form-recall-body {
+      filter: none;
+    }
+    .forms-quick-section {
+      margin-bottom: 28px;
+    }
+    .forms-quick-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 10px;
+    }
+    .form-quick-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      text-decoration: none;
+      color: var(--text);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .form-quick-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+    .form-quick-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .form-quick-top strong {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .form-quick-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .form-quick-meta {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    /* Mobile-first overrides */
+    @media (max-width: 639px) {
+      body { padding: 14px 12px 68px; }
+      header { padding: 18px 16px; border-radius: 14px; margin-bottom: 16px; }
+      header h1 { font-size: 22px; }
+      header p { font-size: 12.5px; }
+      .nav-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 20px; }
+      .nav-card { padding: 12px; }
+      .nav-card strong { font-size: 13px; }
+      .forms-quick-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .form-quick-card { padding: 10px 11px; }
+      .form-quick-top strong { font-size: 12.5px; }
+      .study-toolbar { padding: 10px; gap: 8px; }
+      .search-wrap { flex: 1 1 100%; }
+      .search-input { font-size: 16px; min-height: 40px; }
+      .cumulative-label, .toolbar-btn { min-height: 38px; font-size: 12px; }
+      .belt-filter-bar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 10px;
+      }
+      .belt-filter-bar::-webkit-scrollbar { display: none; }
+      .belt-pill { flex-shrink: 0; min-height: 38px; padding: 7px 13px; }
+      .belt-banner { padding: 13px 14px; }
+      .belt-banner-title h2 { font-size: 16.5px; }
+      .belt-form-link { width: 100%; text-align: center; min-height: 38px; display: inline-flex; align-items: center; justify-content: center; }
+      .belt-body { padding: 14px; }
+      .topic-columns { grid-template-columns: 1fr; gap: 12px; }
+      .topic-box { padding: 13px; }
+      .back-to-top { bottom: 14px; right: 14px; padding: 10px 15px; }
+    }
     @media print {
       body { padding: 0; max-width: 100%; background: #ffffff; }
-      .nav-grid, .study-toolbar, .belt-filter-bar, .study-status, .back-to-top, .study-check, .topic-box-header a, .belt-form-link { display: none !important; }
+      .nav-grid, .forms-quick-section, .study-toolbar, .belt-filter-bar, .study-status, .back-to-top, .study-check, .topic-box-header a, .belt-form-link { display: none !important; }
       .belt-curriculum-card { box-shadow: none; break-inside: avoid; margin-bottom: 16px; }
       .belt-banner { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
@@ -543,6 +660,91 @@
         <span>Po-Eun, Ge-Baek, Peong-Hwa &amp; 2nd Dan</span>
       </a>
     </div>
+    <section class="forms-quick-section">
+      <div class="section-header">
+        <div class="section-title">Forms &amp; Video Walkthroughs</div>
+      </div>
+      <div class="forms-quick-grid">
+        <a href="forms/01-chon-ji.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>1. Chon-Ji</strong>
+            <span class="form-quick-badge" style="background:#ffffff;color:#0f172a;border:1px solid #cbd5e1;">White</span>
+          </div>
+          <div class="form-quick-meta">19 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/02-dan-gun.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>2. Dan-Gun</strong>
+            <span class="form-quick-badge" style="background:#fef08a;color:#713f12;">Yellow</span>
+          </div>
+          <div class="form-quick-meta">21 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/03-do-san.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>3. Do-San</strong>
+            <span class="form-quick-badge" style="background:#ffedd5;color:#9a3412;">Orange</span>
+          </div>
+          <div class="form-quick-meta">24 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/04-won-hyo.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>4. Won-Hyo</strong>
+            <span class="form-quick-badge" style="background:#dcfce7;color:#14532d;">Green</span>
+          </div>
+          <div class="form-quick-meta">28 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/05-yul-gok.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>5. Yul-Gok</strong>
+            <span class="form-quick-badge" style="background:#f3e8ff;color:#581c87;">Purple</span>
+          </div>
+          <div class="form-quick-meta">38 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/06-joong-gun.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>6. Joong-Gun</strong>
+            <span class="form-quick-badge" style="background:#dbeafe;color:#1e3a8a;">Blue</span>
+          </div>
+          <div class="form-quick-meta">32 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/07-toi-gye.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>7. Toi-Gye</strong>
+            <span class="form-quick-badge" style="background:#fee2e2;color:#991b1b;">Red</span>
+          </div>
+          <div class="form-quick-meta">37 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/08-hwa-rang.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>8. Hwa-Rang</strong>
+            <span class="form-quick-badge" style="background:#fef3c7;color:#78350f;">Brown</span>
+          </div>
+          <div class="form-quick-meta">29 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/09-choong-moo.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>9. Choong-Moo</strong>
+            <span class="form-quick-badge" style="background:#78350f;color:#ffffff;">Brown-Black</span>
+          </div>
+          <div class="form-quick-meta">30 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/10-kwang-gae.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>10. Kwang-Gae</strong>
+            <span class="form-quick-badge" style="background:linear-gradient(90deg,#78350f 50%,#0f172a 50%);color:#ffffff;">Half-Black</span>
+          </div>
+          <div class="form-quick-meta">39 Moves &bull; Steps &amp; Videos</div>
+        </a>
+        <a href="forms/11-koryo.html" class="form-quick-card">
+          <div class="form-quick-top">
+            <strong>11. Koryo</strong>
+            <span class="form-quick-badge" style="background:#0f172a;color:#ffffff;border:1px solid #38bdf8;">Black</span>
+          </div>
+          <div class="form-quick-meta">30 Poom &bull; Steps &amp; Videos</div>
+        </a>
+      </div>
+    </section>
+
 
     <div class="section-header">
       <div class="section-title">Curriculum by Belt Level</div>
@@ -557,6 +759,7 @@
         <input type="checkbox" id="cumulativeToggle">
         Cumulative (through belt)
       </label>
+      <button type="button" id="recallBtn" class="toolbar-btn" title="Blur answers so you can quiz yourself and tap to reveal">Recall Mode</button>
       <button type="button" id="printBtn" class="toolbar-btn">Print View</button>
       <button type="button" id="resetChecksBtn" class="toolbar-btn" style="display:none;">Clear Checkmarks</button>
     </div>
@@ -593,9 +796,10 @@
         <a href="forms/01-chon-ji.html" class="belt-form-link">Form #1: Chon-Ji (19 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Basics (down/rising/inner/outer blocks), front kicks, and wrist grab releases.</div>
         <div class="form-summary-box">
           <strong><a href="forms/01-chon-ji.html">Form #1: Chon-Ji (천지)</a></strong>
-          <div class="form-meta-line">19 Movements &bull; Parallel Ready Stance (Narani Junbi Sogi)</div>
+          <div class="form-meta-line">19 Movements &bull; Parallel Ready Stance &bull; Diagram: Cross (+)</div>
           Literally "Heaven and Earth", symbolizing the creation of the world and beginning of human history. Two similar parts: the first represents Heaven, the second Earth.
         </div>
         <div class="topic-columns">
@@ -659,9 +863,10 @@
         <a href="forms/02-dan-gun.html" class="belt-form-link">Form #2: Dan-Gun (21 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Dan-Gun (21), roundhouse kicks, knife-hand blocks, and lapel/rear wrist grabs.</div>
         <div class="form-summary-box">
           <strong><a href="forms/02-dan-gun.html">Form #2: Dan-Gun (단군)</a></strong>
-          <div class="form-meta-line">21 Movements &bull; Parallel Ready Stance</div>
+          <div class="form-meta-line">21 Movements &bull; Parallel Ready Stance &bull; Diagram: Capital I &bull; Kihaps: 8, 17</div>
           Named after holy Dan-Gun, the legendary founder of Korea in 2333 B.C. Introduces knife-hand guarding blocks, twin forearm blocks, and high section punches.
         </div>
         <div class="topic-columns">
@@ -726,9 +931,10 @@
         <a href="forms/03-do-san.html" class="belt-form-link">Form #3: Do-San (24 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Do-San (24), side kicks, bearhug defenses, and X-block / crescent one-steps.</div>
         <div class="form-summary-box">
           <strong><a href="forms/03-do-san.html">Form #3: Do-San (도산)</a></strong>
-          <div class="form-meta-line">24 Movements &bull; Parallel Ready Stance</div>
+          <div class="form-meta-line">24 Movements &bull; Parallel Ready Stance &bull; Diagram: Floor Path &bull; Kihaps: 10, 24</div>
           Pseudonym of patriot Ahn Chang-Ho (1876-1938). The 24 movements represent his entire life devoted to furthering education and the Korean independence movement.
         </div>
         <div class="topic-columns">
@@ -793,9 +999,10 @@
         <a href="forms/04-won-hyo.html" class="belt-form-link">Form #4: Won-Hyo (28 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Won-Hyo (28), hook &amp; spin heel kicks, circular blocks, chokes, and headlock.</div>
         <div class="form-summary-box">
           <strong><a href="forms/04-won-hyo.html">Form #4: Won-Hyo (원효)</a></strong>
-          <div class="form-meta-line">28 Movements &bull; Closed Ready Stance A (Moa Junbi Sogi A)</div>
+          <div class="form-meta-line">28 Movements &bull; Closed Ready Stance A &bull; Diagram: Capital I &bull; Kihap: 14</div>
           Named after the noted monk Won-Hyo, who introduced Buddhism to the Silla Dynasty in 686 A.D. Introduces circular blocks, fixed stances, and bending ready stances.
         </div>
         <div class="topic-columns">
@@ -860,9 +1067,10 @@
         <a href="forms/05-yul-gok.html" class="belt-form-link">Form #5: Yul-Gok (38 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Yul-Gok (38), jump kicks, search blocks, rear choke/sleeper, and hair grab.</div>
         <div class="form-summary-box">
           <strong><a href="forms/05-yul-gok.html">Form #5: Yul-Gok (율곡)</a></strong>
-          <div class="form-meta-line">38 Movements &bull; Parallel Ready Stance</div>
+          <div class="form-meta-line">38 Movements &bull; Parallel Ready Stance &bull; Diagram: Scholar (士) &bull; Kihaps: 23, 27, 36</div>
           Pseudonym of scholar Yi I (1536-1584), nicknamed the "Confucius of Korea". The 38 movements refer to his birthplace on the 38th latitude, and the diagram represents "scholar".
         </div>
         <div class="topic-columns">
@@ -925,9 +1133,10 @@
         <a href="forms/06-joong-gun.html" class="belt-form-link">Form #6: Joong-Gun (32 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Joong-Gun (32), jump spin kicks, form-derived hand combos, shoulder grab, and full nelson.</div>
         <div class="form-summary-box">
           <strong><a href="forms/06-joong-gun.html">Form #6: Joong-Gun (중근)</a></strong>
-          <div class="form-meta-line">32 Movements &bull; Closed Ready Stance B (Moa Junbi Sogi B)</div>
+          <div class="form-meta-line">32 Movements &bull; Closed Ready Stance B &bull; Diagram: Capital I &bull; Kihap: 18</div>
           Named after patriot Ahn Joong-Gun, who assassinated Hiro-Bumi Ito. The 32 movements stand for Mr. Ahn's age when he was executed at Lui-Shung prison (1910).
         </div>
         <div class="topic-columns">
@@ -991,9 +1200,10 @@
         <a href="forms/07-toi-gye.html" class="belt-form-link">Form #7: Toi-Gye (37 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Toi-Gye (37), kicking defenses, tornado/360 side kicks, Coffee Grinder &amp; Ham Sandwich.</div>
         <div class="form-summary-box">
           <strong><a href="forms/07-toi-gye.html">Form #7: Toi-Gye (퇴계)</a></strong>
-          <div class="form-meta-line">37 Movements &bull; Closed Ready Stance B (Moa Junbi Sogi B)</div>
+          <div class="form-meta-line">37 Movements &bull; Closed Ready Stance B &bull; Diagram: Scholar (士) &bull; Kihap: 32</div>
           Pen name of scholar Yi Hwang (16th century), authority on neo-Confucianism. The 37 movements refer to his birthplace on the 37th latitude, and the diagram represents "scholar".
         </div>
         <div class="topic-columns">
@@ -1056,9 +1266,10 @@
         <a href="forms/08-hwa-rang.html" class="belt-form-link">Form #8: Hwa-Rang (29 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Hwa-Rang (29), palm-heel brick break, hook/spin-heel/axe defenses, and ground guard.</div>
         <div class="form-summary-box">
           <strong><a href="forms/08-hwa-rang.html">Form #8: Hwa-Rang (화랑)</a></strong>
-          <div class="form-meta-line">29 Movements &bull; Closed Ready Stance C (Moa Junbi Sogi C)</div>
+          <div class="form-meta-line">29 Movements &bull; Closed Ready Stance C &bull; Diagram: Capital I &bull; Kihaps: 14, 25</div>
           Named after the Hwa-Rang youth group originating in the Silla Dynasty (~1,350 years ago), which became the driving force for the unification of the three kingdoms of Korea.
         </div>
         <div class="topic-columns">
@@ -1133,9 +1344,10 @@
         <a href="forms/09-choong-moo.html" class="belt-form-link">Form #9: Choong-Moo (30 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Choong-Moo (30), 2-board breaks, 4 jumping/spinning kicking routines, and knife-block grabs.</div>
         <div class="form-summary-box">
           <strong><a href="forms/09-choong-moo.html">Form #9: Choong-Moo (충무)</a></strong>
-          <div class="form-meta-line">30 Movements &bull; Parallel Ready Stance</div>
+          <div class="form-meta-line">30 Movements &bull; Parallel Ready Stance &bull; Diagram: Capital I &bull; Kihaps: 14, 23</div>
           Name given to great Admiral Yi Soon-Sin of the Lee Dynasty (1592 A.D. inventor of the Turtle Ship). Ends with a left hand attack symbolizing his regrettable death without chance to show his unrestrained potential.
         </div>
         <div class="topic-columns">
@@ -1215,9 +1427,10 @@
         <a href="forms/10-kwang-gae.html" class="belt-form-link">Form #10: Kwang-Gae (39 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Kwang-Gae (39) mastery; hand, kicking, one-steps, and grabs carry over from Brown-Black.</div>
         <div class="form-summary-box">
           <strong><a href="forms/10-kwang-gae.html">Form #10: Kwang-Gae (광개)</a></strong>
-          <div class="form-meta-line">39 Movements &bull; Parallel Stance with Heaven Hand (Hanulson) &bull; Chang-Hon Tul</div>
+          <div class="form-meta-line">39 Movements &bull; Heaven Hand (Hanulson) &bull; Diagram: Earth (土) &bull; Kihaps: 23, 27</div>
           Named after Gwanggaeto the Great, 19th King of the Goguryeo Dynasty (391 AD). The diagram 土 (Earth) represents the expansion and recovery of lost territory. Main focus at this rank is mastering this form.
         </div>
         <div class="topic-columns">
@@ -1283,9 +1496,10 @@
         <a href="forms/11-koryo.html" class="belt-form-link">Form #11: Koryo Poomsae (30 Poom) &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Koryo (30) &amp; Peong-Hwa (66), hammer-fist brick break, 3-step sparring, and Hapkido.</div>
         <div class="form-summary-box">
           <strong><a href="forms/11-koryo.html">Form #11: Koryo Poomsae (고려 품새)</a></strong> &bull; <a href="advanced-forms/index.html" style="color:var(--accent); font-weight:600; text-decoration:none;">Peong-Hwa (66 Movements)</a>
-          <div class="form-meta-line">Koryo: 30 Poom &bull; Tongmilgi Ready Posture &bull; Kukkiwon Yudanja</div>
+          <div class="form-meta-line">Koryo: 30 Poom &bull; Tongmilgi Ready Posture &bull; Diagram: Scholar (士) &bull; Kihaps: 15, 30</div>
           Koryo represents the seonbae (learned scholar of upright martial spirit) through Goguryeo, Balhae, and Goryeo. Floor pattern traces the Chinese character 士 (scholar). Peong-Hwa (66 movements, Notes P0464-P0466) and school weapons forms ("Bow form: WonHyo 1" P0456, "Sword form: WonHyo 2" P0458) are also listed under Black Belt.
         </div>
         <div class="topic-columns">
@@ -1355,6 +1569,7 @@
         <a href="advanced-forms/index.html" class="belt-form-link">Advanced Forms: Po-Eun &amp; Ge-Baek &rarr;</a>
       </div>
       <div class="belt-body">
+        <div class="belt-hook">Focus: Po-Eun (36) &amp; Ge-Baek (44), 1st Dan breaking, and takedowns (prone, kneeling, chair).</div>
         <div class="form-summary-box">
           <strong><a href="advanced-forms/index.html">Po-Eun (36) &amp; Ge-Baek (44)</a></strong> &bull; <a href="forms/10-kwang-gae.html" style="color:var(--accent); font-weight:600; text-decoration:none;">Kwang-Gae (39)</a>
           <div class="form-meta-line">Chang-Hon 1st Dan Triad &bull; Parallel Ready Stance</div>
@@ -1618,6 +1833,56 @@
       });
 
       initCheckboxes();
+      const recallBtn = document.getElementById('recallBtn');
+      function initRecallWrappers() {
+        document.querySelectorAll('.topic-list > li').forEach(li => {
+          const nodes = Array.from(li.childNodes);
+          const span = document.createElement('span');
+          span.className = 'recall-hide';
+          let seenPrompt = false;
+          nodes.forEach(n => {
+            if (n.nodeType === 1 && n.classList.contains('study-check')) return;
+            if (!seenPrompt && n.nodeType === 1 && n.tagName === 'STRONG') {
+              seenPrompt = true;
+              return;
+            }
+            span.appendChild(n);
+          });
+          li.appendChild(span);
+          li.addEventListener('click', (e) => {
+            if (!document.body.classList.contains('recall-mode')) return;
+            if (e.target.closest('input, a')) return;
+            li.classList.toggle('revealed');
+          });
+        });
+        document.querySelectorAll('.form-summary-box').forEach(box => {
+          const meta = box.querySelector('.form-meta-line');
+          if (meta) {
+            const wrap = document.createElement('div');
+            wrap.className = 'form-recall-body';
+            while (meta.nextSibling) {
+              wrap.appendChild(meta.nextSibling);
+            }
+            box.appendChild(wrap);
+          }
+          box.addEventListener('click', (e) => {
+            if (!document.body.classList.contains('recall-mode')) return;
+            if (e.target.closest('a')) return;
+            box.classList.toggle('revealed');
+          });
+        });
+      }
+      initRecallWrappers();
+      if (recallBtn) {
+        recallBtn.addEventListener('click', () => {
+          const on = document.body.classList.toggle('recall-mode');
+          recallBtn.classList.toggle('active', on);
+          recallBtn.textContent = on ? 'Exit Recall Mode' : 'Recall Mode';
+          if (!on) {
+            document.querySelectorAll('.revealed').forEach(el => el.classList.remove('revealed'));
+          }
+        });
+      }
 
       const initialHash = window.location.hash.replace('#', '');
       let startBelt = 'all';

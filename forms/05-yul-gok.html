@@ -403,6 +403,8 @@
       .movement-table td, .movement-table th { padding: 4px 6px; }
     }
   </style>
+  <link rel="stylesheet" href="../theme.css">
+  <script>(function(){try{var t=localStorage.getItem("tkd_theme");if(t==="dark"||(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
 </head>
 <body>
 
@@ -468,7 +470,7 @@
       <div class="instructor-tabs" id="instructorTabs"></div>
 
       <div class="video-embed-wrapper">
-        <iframe id="videoPlayerFrame" 
+        <iframe id="videoPlayerFrame" referrerpolicy="strict-origin-when-cross-origin" 
                 src="https://www.youtube.com/embed/sd2TS9APMSY" 
                 title="Yul-Gok Tul Tutorial" 
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -929,6 +931,12 @@
       const noteEl = document.getElementById("videoInstructorNote");
       const linkEl = document.getElementById("videoExternalLink");
 
+            if (window.location.protocol === "file:") {
+        const sub = document.querySelector(".video-study-subtitle");
+        if (sub) {
+          sub.textContent = "Local file:// preview blocks YouTube embeds (Error 153): use 'Watch on YouTube' below, or open via http/https.";
+        }
+      }
       if (!tabsContainer || !iframe || !videoData.length) return;
 
       videoData.forEach((item, index) => {
