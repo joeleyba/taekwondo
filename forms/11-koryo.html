@@ -405,6 +405,7 @@
   </style>
   <link rel="stylesheet" href="../theme.css">
   <script>(function(){try{var t=localStorage.getItem("tkd_theme");if(t==="dark"||(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
+  <script src="../theme.js" defer></script>
 </head>
 <body>
 
@@ -487,6 +488,40 @@
         </a>
       </div>
     </section>
+    <details class="compass-card" open>
+      <summary class="compass-summary">
+        <span>Floor Direction Map (D = Front, B/F = Left, A/E = Right)</span>
+        <span class="compass-hint">Map</span>
+      </summary>
+      <div class="compass-body">
+        <svg class="compass-svg" viewBox="0 0 112 112" role="img" aria-label="Taekwondo floor direction diagram">
+          <line x1="24" y1="24" x2="88" y2="88" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <line x1="88" y1="24" x2="24" y2="88" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <line x1="22" y1="26" x2="90" y2="26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="56" y1="20" x2="56" y2="90" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="22" y1="82" x2="90" y2="82" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <polygon points="56,14 52,21 60,21" fill="#0284c7"/>
+          <circle cx="56" cy="82" r="3.5" fill="#0284c7"/>
+          <text x="56" y="11" text-anchor="middle" font-size="10" font-weight="800" fill="#0284c7">D</text>
+          <text x="56" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor">C</text>
+          <text x="13" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">F</text>
+          <text x="99" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">E</text>
+          <text x="13" y="85" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">B</text>
+          <text x="99" y="85" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">A</text>
+        </svg>
+        <div class="compass-legend">
+          <div><span class="compass-code">D</span><span>Front (12 o'clock)</span></div>
+          <div><span class="compass-code">C</span><span>Back (6 o'clock)</span></div>
+          <div><span class="compass-code">B / F</span><span>Left (Start / Front Bar)</span></div>
+          <div><span class="compass-code">A / E</span><span>Right (Start / Front Bar)</span></div>
+          <div><span class="compass-code">BD / DF</span><span>Front-Left 45&deg;</span></div>
+          <div><span class="compass-code">AD / DE</span><span>Front-Right 45&deg;</span></div>
+          <div><span class="compass-code">CF / CE</span><span>Back-Left / Back-Right 45&deg;</span></div>
+          <div class="compass-tip">Tap any Part banner below to collapse or drill one section at a time.</div>
+        </div>
+      </div>
+    </details>
+
 
 
     <section>

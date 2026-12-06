@@ -396,6 +396,62 @@
       text-decoration: underline;
     }
 
+    .commentary-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .commentary-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .commentary-header h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--primary);
+      margin: 0;
+    }
+    .commentary-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: #e0f2fe;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .commentary-intro {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+    }
+    .commentary-item {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #334155;
+    }
+    .commentary-item h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
     @media print {
       body { padding: 0; max-width: 100%; }
       .nav-bar, .nav-btn, .video-study-card { display: none; }
@@ -405,6 +461,7 @@
   </style>
   <link rel="stylesheet" href="../theme.css">
   <script>(function(){try{var t=localStorage.getItem("tkd_theme");if(t==="dark"||(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
+  <script src="../theme.js" defer></script>
 </head>
 <body>
 
@@ -478,6 +535,7 @@
         </iframe>
       </div>
 
+      <div class="video-timestamps-bar" id="videoTimestampsBar" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;"></div>
       <div class="video-info-bar">
         <div class="video-info-desc" id="videoInstructorNote">
           <strong>Sam Tilley:</strong> Step-by-step spoken walkthrough with detailed sine-wave cadence and stance cues.
@@ -487,6 +545,82 @@
         </a>
       </div>
     </section>
+
+    <section class="commentary-card">
+      <div class="commentary-header">
+        <h2>💡 Instructor Commentary & Biomechanics Breakdown</h2>
+        <span class="commentary-badge">GM Donato Nardizzi & Sam Tilley Technical Notes</span>
+      </div>
+      <p class="commentary-intro">
+        Key technical principles, directional memory anchors, and power generation transcribed directly from Grand Master Donato Nardizzi (9th Dan) and Sam Tilley (4th Dan). Keep these principles in mind while training:
+      </p>
+
+      <div class="commentary-grid">
+        <div class="commentary-item highlight-item">
+          <h4>The Golden Direction Rule (GM Nardizzi)</h4>
+          <p><strong>Never Get Lost:</strong> Look at your punching hand to determine your next turn! If you just punched with your <strong>left</strong> hand, turn <strong>left</strong> 90° (anti-clockwise). If you just punched with your <strong>right</strong> hand, turn <strong>right</strong> 180° (clockwise). This rule works 100% of the time through both Part 1 and Part 2.</p>
+        </div>
+
+        <div class="commentary-item">
+          <h4>90° Turn & 40° Pivot Mechanics (Movements 1, 5, 9, 13)</h4>
+          <p><strong>Ball of Foot Pivot:</strong> From walking stance, pull back slightly onto the rear leg into a relaxed neutral posture. Pivot on the ball of the rear foot <strong>40°</strong>, then drop another <strong>50°</strong> as you fall into the new walking stance. Use the final downward drop and hip/lower-abdomen jerk to snap the low outer-forearm block.</p>
+        </div>
+
+        <div class="commentary-item">
+          <h4>180° Clockwise Turns (Movements 3, 7, 11, 15)</h4>
+          <p><strong>Never Pivot on the Heel:</strong> Pull the front foot back toward neutral while pivoting 130° on the ball of the rear foot, then raise slightly and drop firmly into walking stance. Pivoting on the ball of the foot maintains balance, line of sight, and knee stability.</p>
+        </div>
+
+        <div class="commentary-item">
+          <h4>Walking vs. L-Stance Power Generation (Part 1 vs. Part 2)</h4>
+          <p><strong>Hip Jerk vs. Shoulder Jerk:</strong> In walking stance (Part 1), power comes from twisting the hips and lower abdomen. In L-stance (Part 2), because your rear foot is already fixed at 90°, you cannot twist the hips further. Power must be generated through a rapid snap of the upper abdomen and shoulders (shoulder jerk).</p>
+        </div>
+
+        <div class="commentary-item">
+          <h4>L-Stance Weight & Posture (Movements 9, 11, 13, 15)</h4>
+          <p><strong>Drop Straight Down:</strong> When moving from walking stance to L-stance, your rear foot is already in position. Do not drift forward; drop straight down so that 70% of your weight rests on the rear leg and 30% on the front leg.</p>
+        </div>
+
+        <div class="commentary-item">
+          <h4>Sine-Wave Cadence & Stepping Backwards (Sam Tilley)</h4>
+          <p><strong>Down-Up-Down Bounce:</strong> Relax and drop into neutral, rise as the legs pass each other, and drop sharply on fist impact. For Movements 18 and 19 (stepping backwards), maintain full knee relaxation and sine wave, locking the rear heel firmly into the floor on impact.</p>
+        </div>
+      </div>
+    </section>
+    <details class="compass-card" open>
+      <summary class="compass-summary">
+        <span>Floor Direction Map (D = Front, B/F = Left, A/E = Right)</span>
+        <span class="compass-hint">Map</span>
+      </summary>
+      <div class="compass-body">
+        <svg class="compass-svg" viewBox="0 0 112 112" role="img" aria-label="Taekwondo floor direction diagram">
+          <line x1="24" y1="24" x2="88" y2="88" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <line x1="88" y1="24" x2="24" y2="88" stroke="currentColor" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <line x1="22" y1="26" x2="90" y2="26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="56" y1="20" x2="56" y2="90" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="22" y1="82" x2="90" y2="82" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <polygon points="56,14 52,21 60,21" fill="#0284c7"/>
+          <circle cx="56" cy="82" r="3.5" fill="#0284c7"/>
+          <text x="56" y="11" text-anchor="middle" font-size="10" font-weight="800" fill="#0284c7">D</text>
+          <text x="56" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="currentColor">C</text>
+          <text x="13" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">F</text>
+          <text x="99" y="29" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">E</text>
+          <text x="13" y="85" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">B</text>
+          <text x="99" y="85" text-anchor="middle" font-size="9.5" font-weight="700" fill="currentColor">A</text>
+        </svg>
+        <div class="compass-legend">
+          <div><span class="compass-code">D</span><span>Front (12 o'clock)</span></div>
+          <div><span class="compass-code">C</span><span>Back (6 o'clock)</span></div>
+          <div><span class="compass-code">B / F</span><span>Left (Start / Front Bar)</span></div>
+          <div><span class="compass-code">A / E</span><span>Right (Start / Front Bar)</span></div>
+          <div><span class="compass-code">BD / DF</span><span>Front-Left 45&deg;</span></div>
+          <div><span class="compass-code">AD / DE</span><span>Front-Right 45&deg;</span></div>
+          <div><span class="compass-code">CF / CE</span><span>Back-Left / Back-Right 45&deg;</span></div>
+          <div class="compass-tip">Tap any Part banner below to collapse or drill one section at a time.</div>
+        </div>
+      </div>
+    </details>
+
 
     <section>
       <div class="part-header part-heaven">Part 1: Low Blocks & Punches (Moves 1 - 8)</div>
@@ -507,7 +641,13 @@
             <td style="font-weight:700; color:var(--accent); text-align:center;">B</td>
             <td>Turn 90° Left (Move L foot to B)</td>
             <td>Left Walking</td>
-            <td><strong>Low Outer Forearm Block (L)</strong></td>
+            <td><strong>Low Outer Forearm Block (L)</strong>
+                <details class="step-coach-notes">
+                  <summary>💡 Coaching Notes</summary>
+                  <div class="coach-note-body">
+                    <strong>GM Nardizzi:</strong> Pull back into neutral; pivot 40° on ball of rear foot, then drop 50° into walking stance with lower-abdomen hip jerk.
+                  </div>
+                </details></td>
             <td style="text-align:center;">Low</td>
           </tr>
           <tr>
@@ -515,7 +655,13 @@
             <td style="font-weight:700; color:var(--accent); text-align:center;">B</td>
             <td>Step forward (Move R foot to B)</td>
             <td>Right Walking</td>
-            <td><strong>Middle Obverse Forefist Punch (R)</strong></td>
+            <td><strong>Middle Obverse Forefist Punch (R)</strong>
+                <details class="step-coach-notes">
+                  <summary>💡 Coaching Notes</summary>
+                  <div class="coach-note-body">
+                    <strong>Sam Tilley:</strong> Down-up-down sine wave rhythm. Drop into knee, rise slightly during transit, and drop firmly on punch impact.
+                  </div>
+                </details></td>
             <td style="text-align:center;">Middle</td>
           </tr>
           <tr>
@@ -523,7 +669,13 @@
             <td style="font-weight:700; color:var(--accent); text-align:center;">A</td>
             <td>Turn 180° Clockwise (Move R foot to A)</td>
             <td>Right Walking</td>
-            <td><strong>Low Outer Forearm Block (R)</strong></td>
+            <td><strong>Low Outer Forearm Block (R)</strong>
+                <details class="step-coach-notes">
+                  <summary>💡 Coaching Notes</summary>
+                  <div class="coach-note-body">
+                    <strong>GM Nardizzi:</strong> 180° clockwise turn. Pull front foot back into neutral, pivoting 130° on the ball of the rear foot (never on the heel).
+                  </div>
+                </details></td>
             <td style="text-align:center;">Low</td>
           </tr>
           <tr>
@@ -587,7 +739,13 @@
             <td style="font-weight:700; color:var(--accent); text-align:center;">A</td>
             <td>Turn 90° Left to Face Original Right (Move L foot to A)</td>
             <td>Right L-Stance</td>
-            <td><strong>Middle Inner Forearm Block (L)</strong></td>
+            <td><strong>Middle Inner Forearm Block (L)</strong>
+                <details class="step-coach-notes">
+                  <summary>💡 Coaching Notes</summary>
+                  <div class="coach-note-body">
+                    <strong>GM Nardizzi:</strong> 70/30 weight distribution. Rear foot is already angled 90°; generate power by snapping upper abdomen and shoulders.
+                  </div>
+                </details></td>
             <td style="text-align:center;">Middle</td>
           </tr>
           <tr>
@@ -674,8 +832,14 @@
             <td style="font-weight:700; text-align:center;">18</td>
             <td style="font-weight:700; color:var(--accent); text-align:center;">D</td>
             <td>Step backward facing Front (Move R foot back to C)</td>
-            <td>Left Walking</td>
-            <td><strong>Middle Obverse Forefist Punch (L)</strong></td>
+              <td>Left Walking</td>
+              <td><strong>Middle Obverse Forefist Punch (L)</strong>
+                <details class="step-coach-notes">
+                  <summary>💡 Coaching Notes</summary>
+                  <div class="coach-note-body">
+                    <strong>Sam Tilley:</strong> Reverse sine wave. Drop weight smoothly as you step backward, driving rear heel down on punch.
+                  </div>
+                </details></td>
             <td style="text-align:center;">Middle</td>
           </tr>
           <tr>
@@ -683,7 +847,7 @@
             <td style="font-weight:700; color:var(--accent); text-align:center;">D</td>
             <td>Step backward facing Front (Move L foot back to C)</td>
             <td>Right Walking</td>
-            <td><strong>Middle Obverse Forefist Punch (R)</strong> <span class="badge-kihap" title="School Convention">KIHAP!</span></td>
+            <td><strong>Middle Obverse Forefist Punch (R)</strong></td>
             <td style="text-align:center;">Middle</td>
           </tr>
         </tbody>
@@ -708,35 +872,53 @@
           instructor: "Sam Tilley",
           type: "spoken",
           badge: "Spoken Walkthrough",
-          desc: "Step-by-step spoken walkthrough with detailed sine-wave cadence and stance cues."
+          desc: "Step-by-step spoken walkthrough with detailed sine-wave cadence and stance cues.",
+          timestamps: [
+            { time: 17, label: "00:17 Moves 1-2 Walking Low Block & Punch" },
+            { time: 41, label: "00:41 Moves 5-6 Direction Change" },
+            { time: 82, label: "01:22 Moves 9-10 L-Stance Middle Block" },
+            { time: 151, label: "02:31 Moves 18-19 Stepping Backwards" },
+            { time: 160, label: "02:40 Full Continuous Form Demo" }
+          ]
         },
         {
           id: "OPY-Zhfudq8",
           instructor: "Donato Nardizzi",
           type: "spoken",
           badge: "Technical Mechanics",
-          desc: "Grand Master Donato Nardizzi (9th Dan ITF) - in-depth biomechanics, power generation, and sine-wave theory."
+          desc: "Grand Master Donato Nardizzi (9th Dan ITF) - in-depth biomechanics, power generation, and sine-wave theory.",
+          timestamps: [
+            { time: 77, label: "01:17 90° Turn Mechanics (Anti-Clockwise)" },
+            { time: 97, label: "01:37 40° Ball-of-Foot Pivot Technique" },
+            { time: 156, label: "02:36 Hip Jerk Power Generation" },
+            { time: 175, label: "02:55 Walking to L-Stance Transition" },
+            { time: 235, label: "03:55 L-Stance Shoulder Jerk" },
+            { time: 294, label: "04:54 180° Turn on Ball of Foot" }
+          ]
         },
         {
           id: "CGQoQSVSSC0",
           instructor: "Jalyn Croft",
           type: "spoken",
           badge: "Spoken Walkthrough",
-          desc: "Spoken pattern breakdown and step-by-step guidance."
+          desc: "Spoken pattern breakdown and step-by-step guidance.",
+          timestamps: []
         },
         {
           id: "x4g7JMmD6gQ",
           instructor: "Joel Denis",
           type: "visual",
           badge: "Visual Only",
-          desc: "Visual reference performance demonstrating full form continuity and timing."
+          desc: "Visual reference performance demonstrating full form continuity and timing.",
+          timestamps: []
         },
         {
           id: "pRbmNys1tKI",
           instructor: "ITF Tuls",
           type: "visual",
           badge: "Visual Standard",
-          desc: "Standard ITF pattern demonstration and competition-pace reference."
+          desc: "Standard ITF pattern demonstration and competition-pace reference.",
+          timestamps: []
         }
       ];
 
@@ -744,32 +926,56 @@
       const iframe = document.getElementById("videoPlayerFrame");
       const noteEl = document.getElementById("videoInstructorNote");
       const linkEl = document.getElementById("videoExternalLink");
+      const tsContainer = document.getElementById("videoTimestampsBar");
 
-            if (window.location.protocol === "file:") {
-        const sub = document.querySelector(".video-study-subtitle");
-        if (sub) {
-          sub.textContent = "Local file:// preview blocks YouTube embeds (Error 153): use 'Watch on YouTube' below, or open via http/https.";
+      if (tabsContainer && iframe && videoData.length) {
+        function renderTimestamps(item) {
+          if (!tsContainer) return;
+          tsContainer.innerHTML = "";
+          if (item.timestamps && item.timestamps.length > 0) {
+            const label = document.createElement("span");
+            label.className = "ts-label";
+            label.textContent = "Jump to Coaching Point:";
+            tsContainer.appendChild(label);
+
+            item.timestamps.forEach(ts => {
+              const chip = document.createElement("button");
+              chip.type = "button";
+              chip.className = "timestamp-chip";
+              chip.textContent = ts.label;
+              chip.onclick = function() {
+                iframe.src = "https://www.youtube.com/embed/" + item.id + "?start=" + ts.time + "&autoplay=1";
+              };
+              tsContainer.appendChild(chip);
+            });
+            tsContainer.style.display = "flex";
+          } else {
+            tsContainer.style.display = "none";
+          }
         }
-      }
-      if (!tabsContainer || !iframe || !videoData.length) return;
 
-      videoData.forEach((item, index) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "instructor-tab-btn" + (index === 0 ? " active" : "");
-        btn.innerHTML = (item.type === "spoken" ? "🎙️ " : "👁️ ") + item.instructor + 
-          ' <span class="tab-tag tab-tag-' + item.type + '">' + item.badge + '</span>';
-        
-        btn.addEventListener("click", function() {
-          document.querySelectorAll(".instructor-tab-btn").forEach(b => b.classList.remove("active"));
-          btn.classList.add("active");
-          iframe.src = "https://www.youtube.com/embed/" + item.id;
-          noteEl.innerHTML = "<strong>" + item.instructor + ":</strong> " + item.desc;
-          linkEl.href = "https://youtu.be/" + item.id;
+        videoData.forEach((item, index) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "instructor-tab-btn" + (index === 0 ? " active" : "");
+          btn.innerHTML = (item.type === "spoken" ? "🗣️ " : "👁️ ") + item.instructor + 
+            ' <span class="tab-tag tab-tag-' + item.type + '">' + item.badge + '</span>';
+          
+          btn.addEventListener("click", function() {
+            document.querySelectorAll(".instructor-tab-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            iframe.src = "https://www.youtube.com/embed/" + item.id;
+            noteEl.innerHTML = "<strong>" + item.instructor + ":</strong> " + item.desc;
+            linkEl.href = "https://youtu.be/" + item.id;
+            renderTimestamps(item);
+          });
+
+          tabsContainer.appendChild(btn);
         });
 
-        tabsContainer.appendChild(btn);
-      });
+        // Initialize timestamps for default first tab
+        renderTimestamps(videoData[0]);
+      }
     })();
   </script>
 </body>

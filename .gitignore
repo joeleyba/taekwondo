@@ -1,5 +1,6 @@
 # Private local drafts & audio assets
 audio-guides/
+tmp/
 *.mp3
 *.wav
 *.m4a
