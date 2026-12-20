@@ -241,6 +241,104 @@ body > header .subpage-theme-btn:hover {
   color: var(--text-body);
 }
 
+.stance-grid {
+  display: grid;
+}
+
+.stance-card {
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+}
+
+.stance-card h3 {
+  font-size: 13.5px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.stance-card ul {
+  margin-left: 18px;
+  font-size: 12.5px;
+  line-height: 1.48;
+}
+
+.stance-card li {
+  margin-bottom: 4px;
+}
+
+/* Common Testing Faults Card */
+.faults-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 4px solid #f59e0b !important;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.faults-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.faults-header h2 {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text);
+  margin: 0;
+}
+
+.faults-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #b45309;
+  background-color: #fef3c7;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+[data-theme="dark"] .faults-badge {
+  color: #fcd34d;
+  background-color: rgba(245, 158, 11, 0.18);
+}
+
+.faults-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.fault-item {
+  background-color: var(--sub-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 11px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-body);
+}
+
+.fault-item strong {
+  color: var(--text);
+}
+
+@media (min-width: 640px) {
+  .faults-card {
+    padding: 18px 20px;
+  }
+  .faults-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
 /* Floor Direction Compass Card */
 .compass-card {
   background-color: var(--card-bg);
