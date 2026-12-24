@@ -1,5 +1,6 @@
-# Private local drafts & audio assets
+# Private local drafts & reference assets
 audio-guides/
+reference/
 tmp/
 *.mp3
 *.wav

@@ -5,13 +5,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UMA Taekwondo Notes</title>
-  <meta name="description" content="Personal Taekwondo notes from Master Tom Malone's UMA curriculum. Organized by belt level and topic: forms, hand blocks, kicking, one-steps, grab releases, and breaking.">
+  <meta name="description" content="UMA Taekwondo notes. Organized by belt level and topic: forms, hand blocks, kicking, one-steps, grab releases, and breaking.">
   <link rel="canonical" href="https://www.joeleyba.com/taekwondo/index.html">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.joeleyba.com/taekwondo/index.html">
   <meta property="og:title" content="UMA Taekwondo Notes">
-  <meta property="og:description" content="Personal Taekwondo notes from Master Tom Malone's UMA curriculum, organized by belt level and topic.">
+  <meta property="og:description" content="UMA Taekwondo notes, organized by belt level and topic.">
 
   <style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap');
@@ -483,21 +483,6 @@
       position: relative;
       padding-left: 2px;
     }
-    .study-check {
-      margin-right: 6px;
-      accent-color: #16a34a;
-      cursor: pointer;
-      vertical-align: middle;
-      opacity: 0.45;
-      transition: opacity 0.15s ease;
-    }
-    .topic-list li:hover .study-check,
-    .study-check:checked {
-      opacity: 1;
-    }
-    .topic-list li.checked-item {
-      color: var(--text-muted);
-    }
     .belt-hook {
       font-size: 12.5px;
       font-weight: 600;
@@ -639,12 +624,6 @@
       border-radius: 999px;
       margin-left: 8px;
     }
-    body.unchecked-only .topic-list > li.checked-item {
-      display: none;
-    }
-    .topic-box.all-checked-hidden {
-      display: none;
-    }
     .recall-pill {
       display: none;
       font-size: 11px;
@@ -700,7 +679,7 @@
     }
     @media print {
       body { padding: 0; max-width: 100%; background: #ffffff; }
-      .quick-drawers, .nav-grid, .forms-quick-section, .study-toolbar, .belt-filter-bar, .study-status, .back-to-top, .study-check, .topic-box-header a, .belt-form-link { display: none !important; }
+      .quick-drawers, .nav-grid, .forms-quick-section, .study-toolbar, .belt-filter-bar, .study-status, .back-to-top, .topic-box-header a, .belt-form-link { display: none !important; }
       .belt-curriculum-card { box-shadow: none; break-inside: avoid; margin-bottom: 16px; }
       .belt-banner { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
@@ -711,7 +690,7 @@
   <header>
     <div>
       <h1>UMA Taekwondo Notes</h1>
-      <p>Personal notes from Master Tom Malone's curriculum (Medina, MN), cross-referenced with Chang-Hon Tul and Kukkiwon terminology</p>
+      <p>Forms &bull; Blocks &bull; Kicks &bull; One-Steps &bull; Grab Defenses</p>
     </div>
     <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">Dark Mode</button>
   </header>
@@ -867,10 +846,9 @@
         <input type="checkbox" id="cumulativeToggle">
         Cumulative (through belt)
       </label>
+      <a class="toolbar-btn" style="text-decoration:none" id="practiceDeck" href="recall.html">Practice cards</a>
       <button type="button" id="recallBtn" class="toolbar-btn" title="Blur answers so you can quiz yourself and tap to reveal">Recall Mode</button>
-      <button type="button" id="uncheckedBtn" class="toolbar-btn" title="Hide checked items so only unpracticed moves remain">Unchecked Only</button>
       <button type="button" id="printBtn" class="toolbar-btn">Print View</button>
-      <button type="button" id="resetChecksBtn" class="toolbar-btn" style="display:none;">Clear Checkmarks</button>
     </div>
 
     <div class="study-status">
@@ -890,7 +868,7 @@
         <a href="forms/01-chon-ji.html" class="belt-form-link">Form #1: Chon-Ji (19 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
-        <div class="belt-hook">Focus: Basics (down/rising/inner/outer blocks), front kicks, and wrist grab releases.</div>
+        <div class="belt-hook">Focus: Basics (down/rising/outer/inner blocks), front kicks, and wrist grab releases.</div>
         <div class="form-summary-box">
           <strong><a href="forms/01-chon-ji.html">Form #1: Chon-Ji (천지)</a></strong>
           <div class="form-meta-line">19 Movements &bull; Parallel Ready Stance &bull; Diagram: Cross (+) &bull; Kihap: 19</div>
@@ -1523,7 +1501,7 @@
               <a href="advanced-forms/index.html" style="color:var(--accent);">Advanced Forms &rarr;</a>
             </div>
             <ul class="topic-list">
-              <li>Student-created 20-30 movement form using nunchaku, sword, or staff (Notes P0399-P0402).</li>
+              <li>Student-created 20-30 movement form using nunchaku, sword, or staff.</li>
             </ul>
           </div>
         </div>
@@ -1540,14 +1518,14 @@
         <a href="forms/10-kwang-gae.html" class="belt-form-link">Form #10: Kwang-Gae (39 Movements) &rarr;</a>
       </div>
       <div class="belt-body">
-        <div class="belt-hook">Focus: Kwang-Gae (39) mastery; hand, kicking, one-steps, and grabs carry over from Brown-Black.</div>
+        <div class="belt-hook">Focus: Kwang-Gae (39) &bull; Brown Belt Black Stripe blocks, kicks, one-steps and grabs.</div>
         <div class="form-summary-box">
           <strong><a href="forms/10-kwang-gae.html">Form #10: Kwang-Gae (광개)</a></strong>
           <div class="form-meta-line">39 Movements &bull; Heaven Hand (Hanulson) &bull; Diagram: Earth (土) &bull; Kihaps: 23, 27</div>
-          Named after Gwanggaeto the Great, 19th King of the Goguryeo Dynasty (391 AD). The diagram 土 (Earth) represents the expansion and recovery of lost territory. Main focus at this rank is mastering this form.
+          Named after Gwanggaeto the Great, 19th King of the Goguryeo Dynasty (391 AD). The diagram 土 (Earth) represents the expansion and recovery of lost territory.
         </div>
         <div class="topic-columns">
-          <div class="topic-box" data-check-belt="brown-black">
+          <div class="topic-box">
             <div class="topic-box-header">
               <h3>Hand &amp; Blocking (Carry-Over)</h3>
               <a href="blocking-routines/index.html#brown-black">Full Details &rarr;</a>
@@ -1560,7 +1538,7 @@
               <li>Stepping forward double palm strike</li>
             </ol>
           </div>
-          <div class="topic-box" data-check-belt="brown-black">
+          <div class="topic-box">
             <div class="topic-box-header">
               <h3>Kicking (Carry-Over)</h3>
               <a href="kicking-routines/index.html#brown-black">Full Details &rarr;</a>
@@ -1572,7 +1550,7 @@
               <li>Inside-out, outside-in</li>
             </ol>
           </div>
-          <div class="topic-box" data-check-belt="brown-black">
+          <div class="topic-box">
             <div class="topic-box-header">
               <h3>One-Step Sparring (Carry-Over)</h3>
               <a href="one-steps/index.html#brown-black">Full Details &rarr;</a>
@@ -1585,7 +1563,7 @@
               <li>Hands held behind head (knife hands), step back to back stance, knife hand guarding block low, 360 degree side kick.</li>
             </ol>
           </div>
-          <div class="topic-box" data-check-belt="brown-black">
+          <div class="topic-box">
             <div class="topic-box-header">
               <h3>Grab Defenses (Carry-Over)</h3>
               <a href="grab-defenses/index.html#brown-black">Full Details &rarr;</a>
@@ -1613,7 +1591,7 @@
         <div class="form-summary-box">
           <strong><a href="forms/11-koryo.html">Form #11: Koryo Poomsae (고려 품새)</a></strong> &bull; <a href="advanced-forms/index.html" style="color:var(--accent); font-weight:600; text-decoration:none;">Peong-Hwa (66 Movements)</a>
           <div class="form-meta-line">Koryo: 30 Poom &bull; Tongmilgi Ready Posture &bull; Diagram: Scholar (士) &bull; Kihaps: 11, 30</div>
-          Koryo represents the seonbae (learned scholar of upright martial spirit) through Goguryeo, Balhae, and Goryeo. Floor pattern traces the Chinese character 士 (scholar). Peong-Hwa (66 movements, Notes P0464-P0466) and school weapons forms ("Bow form: WonHyo 1" P0456, "Sword form: WonHyo 2" P0458) are also listed under Black Belt.
+          Koryo represents the seonbae (learned scholar of upright martial spirit) through Goguryeo, Balhae, and Goryeo. Floor pattern traces the Chinese character 士 (scholar). Peong-Hwa &bull; 66 movements.
         </div>
         <div class="topic-columns">
           <div class="topic-box">
@@ -1647,7 +1625,7 @@
           </div>
           <div class="topic-box">
             <div class="topic-box-header">
-              <h3>Three-Step Sparring (P0449-P0453)</h3>
+              <h3>Three-Step Sparring</h3>
               <a href="one-steps/index.html#black">Full Details &rarr;</a>
             </div>
             <ol class="topic-list">
@@ -1659,7 +1637,7 @@
           </div>
           <div class="topic-box">
             <div class="topic-box-header">
-              <h3>Hapkido Defenses (P0444-P0447)</h3>
+              <h3>Hapkido Defenses</h3>
               <a href="grab-defenses/index.html#black">Full Details &rarr;</a>
             </div>
             <ol class="topic-list">
@@ -1680,7 +1658,7 @@
             </ol>
             <div class="sub-heading">Vital Points (<a href="grab-defenses/index.html#vital-points" style="color:var(--accent);text-decoration:none;">9 Kupso &amp; WHO Codes</a>)</div>
             <ul class="topic-list">
-              <li><strong>9 School Vital Points:</strong> Crown (Baihui), Liver/Flank (Tang Men), Solar/Sternum (Po Lang), Philtrum, Temple, Carotid, Floating Ribs, Groin, Instep.</li>
+              <li><strong>Vital points:</strong> Crown (Baihui), Liver/Flank (Tang Men), Solar/Sternum (Po Lang), Philtrum, Temple, Carotid, Floating Ribs, Groin, Instep.</li>
             </ul>
           </div>
         </div>
@@ -1701,12 +1679,12 @@
         <div class="form-summary-box">
           <strong><a href="advanced-forms/index.html">Po-Eun (36) &amp; Ge-Baek (44)</a></strong> &bull; <a href="forms/10-kwang-gae.html" style="color:var(--accent); font-weight:600; text-decoration:none;">Kwang-Gae (39)</a>
           <div class="form-meta-line">Chang-Hon 1st Dan Triad &bull; Parallel Ready Stance</div>
-          Po-Eun (36 movements, Notes P0514) and Ge-Baek (44 movements, Notes P0515) complete the 1st Dan Chang-Hon triad alongside Kwang-Gae (covered at Half Brown / Half Black).
+          Kwang-Gae (39) &bull; Po-Eun (36) &bull; Ge-Baek (44)
         </div>
         <div class="topic-columns">
           <div class="topic-box">
             <div class="topic-box-header">
-              <h3>1st Dan Breaking (P0489-P0493)</h3>
+              <h3>1st Dan Breaking</h3>
               <a href="kicking-routines/index.html#breaking">Full Details &rarr;</a>
             </div>
             <ul class="topic-list">
@@ -1718,7 +1696,7 @@
           </div>
           <div class="topic-box">
             <div class="topic-box-header">
-              <h3>1st Dan One-Step Takedowns &amp; Positional Defenses (P0470-P0511)</h3>
+              <h3>1st Dan One-Step Takedowns &amp; Positional Defenses</h3>
               <a href="one-steps/index.html#1st-dan">Full Details &rarr;</a>
             </div>
             <ul class="topic-list">
@@ -1745,8 +1723,6 @@
       const BELT_ORDER = ['white', 'yellow', 'orange', 'green', 'purple', 'blue', 'red', 'brown', 'brown-black', 'half-brown-black', 'black', '1st-dan'];
       const STORAGE_BELT = 'tkd_selected_belt';
       const STORAGE_CUMULATIVE = 'tkd_cumulative';
-      const STORAGE_CHECKS = 'tkd_checks_v2';
-      const STORAGE_LEGACY_CHECKS = 'tkd_checks';
 
       const filterBar = document.getElementById('beltFilterBar');
       const pills = Array.from(document.querySelectorAll('#beltFilterBar .belt-pill'));
@@ -1755,9 +1731,7 @@
       const clearSearchBtn = document.getElementById('clearSearchBtn');
       const cumulativeToggle = document.getElementById('cumulativeToggle');
       const recallBtn = document.getElementById('recallBtn');
-      const uncheckedBtn = document.getElementById('uncheckedBtn');
       const printBtn = document.getElementById('printBtn');
-      const resetChecksBtn = document.getElementById('resetChecksBtn');
       const statusEl = document.getElementById('studyStatusText');
       const emptyEl = document.getElementById('emptySearchState');
       const formsDrawer = document.getElementById('formsDrawer');
@@ -1768,103 +1742,6 @@
       }
 
       let currentBelt = 'all';
-      let savedChecks = {};
-      try {
-        savedChecks = JSON.parse(localStorage.getItem(STORAGE_CHECKS) || 'null') || {};
-      } catch (e) {}
-
-      function slugify(str) {
-        return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 56);
-      }
-
-      // Migrate v1 index-based checks if present
-      let legacyChecks = null;
-      try {
-        legacyChecks = JSON.parse(localStorage.getItem(STORAGE_LEGACY_CHECKS) || 'null');
-      } catch (e) {}
-
-      const keyToInputs = {};
-
-      function syncCheckKey(key, isChecked) {
-        if (isChecked) {
-          savedChecks[key] = 1;
-        } else {
-          delete savedChecks[key];
-        }
-        (keyToInputs[key] || []).forEach(entry => {
-          entry.cb.checked = isChecked;
-          entry.li.classList.toggle('checked-item', isChecked);
-        });
-        try { localStorage.setItem(STORAGE_CHECKS, JSON.stringify(savedChecks)); } catch (e) {}
-        updateResetBtn();
-        applyUncheckedBoxes();
-      }
-
-      function initCheckboxes() {
-        let migrated = false;
-        cards.forEach(card => {
-          const cardBelt = card.getAttribute('data-belt');
-          const items = card.querySelectorAll('.topic-list > li');
-          items.forEach((li, idx) => {
-            const box = li.closest('.topic-box');
-            const scopeBelt = (box && box.getAttribute('data-check-belt')) || cardBelt;
-            const key = scopeBelt + ':' + slugify(li.textContent);
-
-            if (legacyChecks && legacyChecks[cardBelt + ':' + idx] && !savedChecks[key]) {
-              savedChecks[key] = 1;
-              migrated = true;
-            }
-
-            const cb = document.createElement('input');
-            cb.type = 'checkbox';
-            cb.className = 'study-check';
-            cb.title = 'Mark practiced';
-            cb.checked = !!savedChecks[key];
-            if (cb.checked) {
-              li.classList.add('checked-item');
-            }
-
-            if (!keyToInputs[key]) keyToInputs[key] = [];
-            keyToInputs[key].push({ cb: cb, li: li });
-
-            cb.addEventListener('change', () => {
-              syncCheckKey(key, cb.checked);
-            });
-            li.insertBefore(cb, li.firstChild);
-          });
-        });
-        if (migrated) {
-          try {
-            localStorage.setItem(STORAGE_CHECKS, JSON.stringify(savedChecks));
-            localStorage.removeItem(STORAGE_LEGACY_CHECKS);
-          } catch (e) {}
-        }
-        updateResetBtn();
-      }
-
-      function updateResetBtn() {
-        const count = Object.keys(savedChecks).length;
-        if (resetChecksBtn) {
-          resetChecksBtn.style.display = count > 0 ? 'inline-block' : 'none';
-          resetChecksBtn.textContent = 'Clear Checkmarks (' + count + ')';
-        }
-      }
-
-      function applyUncheckedBoxes() {
-        const onlyUnchecked = document.body.classList.contains('unchecked-only');
-        cards.forEach(card => {
-          card.querySelectorAll('.topic-box').forEach(box => {
-            if (!onlyUnchecked) {
-              box.classList.remove('all-checked-hidden');
-              return;
-            }
-            const items = Array.from(box.querySelectorAll('.topic-list > li'));
-            const hasRemaining = items.some(li => !li.classList.contains('checked-item') && !li.classList.contains('search-hidden'));
-            box.classList.toggle('all-checked-hidden', items.length > 0 && !hasRemaining);
-          });
-        });
-      }
-
       function centerActivePill(smooth) {
         if (!filterBar) return;
         const activePill = pills.find(p => p.getAttribute('data-belt') === currentBelt);
@@ -1941,7 +1818,6 @@
           if (cardHasMatch) visibleCards++;
         });
 
-        applyUncheckedBoxes();
 
         if (emptyEl) {
           emptyEl.classList.toggle('visible', visibleCards === 0);
@@ -1964,6 +1840,7 @@
 
       function selectBelt(belt, updateHash, savePref, smoothPill) {
         currentBelt = belt;
+        document.getElementById('practiceDeck').href='recall.html'+(belt==='all'?'':'?deck='+encodeURIComponent(belt));
         if (savePref) {
           try { localStorage.setItem(STORAGE_BELT, belt); } catch (e) {}
         }
@@ -2003,26 +1880,8 @@
           applyView(false);
         });
       }
-      if (uncheckedBtn) {
-        uncheckedBtn.addEventListener('click', () => {
-          const on = document.body.classList.toggle('unchecked-only');
-          uncheckedBtn.classList.toggle('active', on);
-          uncheckedBtn.textContent = on ? 'Show All Items' : 'Unchecked Only';
-          applyUncheckedBoxes();
-        });
-      }
       if (printBtn) {
         printBtn.addEventListener('click', () => window.print());
-      }
-      if (resetChecksBtn) {
-        resetChecksBtn.addEventListener('click', () => {
-          savedChecks = {};
-          try { localStorage.removeItem(STORAGE_CHECKS); } catch (e) {}
-          document.querySelectorAll('.study-check').forEach(cb => { cb.checked = false; });
-          document.querySelectorAll('.topic-list li.checked-item').forEach(li => li.classList.remove('checked-item'));
-          updateResetBtn();
-          applyUncheckedBoxes();
-        });
       }
 
       document.addEventListener('keydown', (e) => {
@@ -2040,7 +1899,6 @@
         if (pills.some(p => p.getAttribute('data-belt') === h)) selectBelt(h, false, false, true);
       });
 
-      initCheckboxes();
 
       function initRecallWrappers() {
         document.querySelectorAll('.topic-list > li').forEach(li => {
@@ -2049,7 +1907,6 @@
           span.className = 'recall-hide';
           let seenPrompt = false;
           nodes.forEach(n => {
-            if (n.nodeType === 1 && n.classList.contains('study-check')) return;
             if (!seenPrompt && n.nodeType === 1 && n.tagName === 'STRONG') {
               seenPrompt = true;
               return;
@@ -2069,18 +1926,13 @@
               li.appendChild(pill);
             }
           } else {
-            const cb = li.querySelector('.study-check');
-            if (cb && cb.nextSibling) {
-              li.insertBefore(pill, cb.nextSibling);
-            } else {
               li.insertBefore(pill, li.firstChild);
-            }
           }
 
           li.appendChild(span);
           li.addEventListener('click', (e) => {
             if (!document.body.classList.contains('recall-mode')) return;
-            if (e.target.closest('input, a')) return;
+            if (e.target.closest('input, a, button')) return;
             li.classList.toggle('revealed');
           });
         });
@@ -2168,6 +2020,7 @@
       }
     })();
   </script>
+  <script src="technique-refs.js" defer></script>
 
 </body>
 </html>
